@@ -1,2 +1,0 @@
-# Student-grade-
-# Tranding-platform
